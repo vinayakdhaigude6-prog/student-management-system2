@@ -15,20 +15,20 @@ The Student Management System is a web-based application designed to manage stud
 
 # Acceptance Criteria (Given, When, Then)
 ## Successful login
-Given the admin has a registered account.
-When the admin enters valid email and password.
-Then the system should authenticate the admin and redirect to the dashboard.
+-Given the admin has a registered account.
+-When the admin enters valid email and password.
+-Then the system should authenticate the admin and redirect to the dashboard.
 ## Invalid login
-Given the admin is on the login page.
-When the admin enters an incorrect password.
-Then the system should display an appropriate error message.
+-Given the admin is on the login page.
+-When the admin enters an incorrect password.
+-Then the system should display an appropriate error message.
 
 # (DOR)
-Student registration requirements are clear.
-Required fields are identified.
-Duplicate registration validation is defined.
+-Student registration requirements are clear.
+-Required fields are identified.
+-Duplicate registration validation is defined.
 
-#(DOD)
-Admin can successfully add a student.
-Mandatory field validation works.
-Duplicate registration is prevented.
+# (DOD)
+-Admin can successfully add a student.
+-Mandatory field validation works.
+-Duplicate registration is prevented.
